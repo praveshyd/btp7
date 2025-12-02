@@ -1,0 +1,361 @@
+Questions,Answers,Difficulty,Class,qid,played
+Mumbai is the capital of which state,Maharashtra,1.0,1,0,False
+Patna is the capital of which state,Bihar,1.0,1,1,False
+New Delhi is the capital of which Union Territory?,Delhi,1.0,1,2,False
+Where is India Gate located?,Delhi,1.0,1,3,False
+Where is Red Fort?,Delhi,1.0,1,4,False
+pink city of india is in which state?,Rajasthan,1.0,1,5,False
+Old Delhi is in which union territory? ,Delhi,1.0,1,6,False
+Agra home to Taj Mahal is in which state?,Uttar Pradesh,1.0,1,7,False
+Jaipur is the capital of which state,Rajasthan,1.0,1,8,False
+The city of nawabs Lucknow is in which state?,Uttar Pradesh,1.0,1,9,False
+Which state is famous for the sweet Rasgulla,West Bengal,1.5,1,10,False
+Jaisalmer the Golden City is in which state?,Rajasthan,1.5,1,11,False
+Nagpur the Orange City is in which state?,Maharashtra,1.5,1,12,False
+the city of nawabs lucknow is in which state?,Uttar Pradesh,1.5,1,13,False
+Which state is famous for the food Litti Chokha,Bihar,1.5,1,14,False
+In which state is the festival Chhath Puja celebrated,Bihar,1.5,1,15,False
+Navratri is celebrated in which state?,Gujarat,1.5,1,16,False
+Varanasi is in which state?,Uttar Pradesh,1.5,1,17,False
+In which state is the largest desert located,Rajasthan,1.5,1,18,False
+Which state is famous for the food Dosa,Tamil Nadu,1.5,1,19,False
+Ganesh Chaturthi is celebrated in which state? ,Maharashtra,1.9,1,20,False
+Golden Temple is in which state? ,Punjab,1.9,1,21,False
+Himalayas are in which state?,Uttarakhand,1.9,1,22,False
+Aurangabad is in which state?,Maharashtra,1.9,1,23,False
+Amritsar home to Golden Temple is in which state?,Punjab,1.9,1,24,False
+Which state is called the Land of Sand Dunes?,Rajasthan,1.9,1,25,False
+Which state is famous for Makki di Roti and Sarson da Saag,Punjab,1.9,1,26,False
+Ludhiana is in which state?,Punjab,1.9,1,27,False
+Durga Puja is celebrated in which state?,West Bengal,1.9,1,28,False
+In which state are tea gardens found,Assam,1.9,1,29,False
+Where is Qutub Minar? ,Delhi,2.0,2,30,False
+Chandigarh is the capital of which state?,Punjab,2.0,2,31,False
+Which state is famous for the food Dhokla,Gujarat,2.0,2,32,False
+Patiala is in which state?,Punjab,2.0,2,33,False
+Which state is famous for Chole Bhature,Punjab,2.0,2,34,False
+Chennai is the capital of which state,Tamil Nadu,2.0,2,35,False
+In which Union Territory is Chole Kulche very famous?,Delhi,2.0,2,36,False
+Jalandhar is in which state?,Punjab,2.0,2,37,False
+Lohri is celebrated in which state?,Punjab,2.0,2,38,False
+Humayuns Tomb is in which state? 			,Delhi,2.0,2,39,False
+Bhangra dance is popular in which state?,Punjab,2.5,2,40,False
+Puducherry is the capital of which Union Territory?,Puducherry,2.5,2,41,False
+Bhopal is the capital of which state,Madhya Pradesh,2.5,2,42,False
+which state is called the land of palaces? ,Rajasthan,2.5,2,43,False
+Which state is famous for Dal Baati Churma,Rajasthan,2.5,2,44,False
+Raj Niwas is in which Union Territory?,Delhi,2.5,2,45,False
+Independence Day at Red Fort is celebrated in which Union Territory?,Delhi,2.5,2,46,False
+Leh is the joint capital of which Union Territory?,Ladakh,2.5,2,47,False
+Gateway of India is in which state?,Maharashtra,2.5,2,48,False
+Charminar is in which state?,Telangana,2.5,2,49,False
+Onam is celebrated in which state? ,Kerala,2.9,2,50,False
+Uttarayan is celebrated in which state?,Gujarat,2.9,2,51,False
+Which state celebrates Pongal? ,Tamil Nadu,2.9,2,52,False
+In which state is the Sun Temple located,Odisha,2.9,2,53,False
+In which state are backwaters found,Kerala,2.9,2,54,False
+In which Union Territory is the Phool Walon Ki Sair celebrated?,Delhi,2.9,2,55,False
+Rose Garden is in which Union Territory?,Chandigarh,2.9,2,56,False
+In which state is the Chennai port located,Tamil Nadu,2.9,2,57,False
+Which state celebrates Onam with Vallamkali boat race?,Kerala,2.9,2,58,False
+Which state is called the land of Gods devbhoomi?,Uttarakhand,2.9,2,59,False
+Panaji is the capital of which state?,Goa,3.0,3,60,False
+Which state is famous for Pav Bhaji,Maharashtra,3.0,3,61,False
+Delhi High Court is in which Union Territory?,Delhi,3.0,3,62,False
+Which state has the Bengal Tiger as its famous animal?,West Bengal,3.0,3,63,False
+Which state has the Camel as its famous animal?,Rajasthan,3.0,3,64,False
+In which state is the Jantar Mantar located,Rajasthan,3.0,3,65,False
+Which state celebrates Desert Festival in Jaisalmer? ,Rajasthan,3.0,3,66,False
+Indira Gandhi International Airport is in which Union Territory?,Delhi,3.0,3,67,False
+Thar Desert is in which state?,Rajasthan,3.0,3,68,False
+Which state is called the land of litchis? ,Bihar,3.0,3,69,False
+In which state is the Teej festival celebrated,Rajasthan,3.5,3,70,False
+In which state is the Kite Festival celebrated,Gujarat,3.5,3,71,False
+Which state is famous for Hyderabadi Biryani,Telangana,3.5,3,72,False
+Which state is famous for cricket?,Maharashtra,3.5,3,73,False
+Gidda dance is popular in which state?,Punjab,3.5,3,74,False
+In which Union Territory is Nicobarese spoken?,Andaman and Nicobar Islands,3.5,3,75,False
+Which state is called the Land of Five Rivers? ,Punjab,3.5,3,76,False
+Which state has Mount Abu the only hill station of the desert? ,Rajasthan,3.5,3,77,False
+Gaya is in which state?,Bihar,3.5,3,78,False
+Which state is famous for wrestling?,Haryana,3.5,3,79,False
+Which state is famous for kabaddi? ,Haryana,3.9,3,80,False
+Virat Kohli was from which state? ,Delhi,3.9,3,81,False
+Which state celebrates Pushkar Camel Fair? ,Rajasthan,3.9,3,82,False
+In which Union Territory is the Island Tourism Festival celebrated?,Andaman and Nicobar Islands,3.9,3,83,False
+Itanagar is the capital of which state,Arunachal Pradesh,3.9,3,84,False
+Srinagar is the summer capital of which Union Territory?,Jammu and Kashmir,3.9,3,85,False
+Nalanda is in which state?,Bihar,3.9,3,86,False
+Somnath is in which state?,Gujarat,3.9,3,87,False
+Mysore Palace is in which state?,Karnataka,3.9,3,88,False
+Victoria Memorial is in which state?,West Bengal,3.9,3,89,False
+Which state has the Rose as its famous flower? ,Madhya Pradesh,4.0,4,90,False
+Which state speaks Maithili? ,Bihar,4.0,4,91,False
+One horned Rhinoceros is the state animal of which state? ,Assam,4.0,4,92,False
+Which state is called spice garden of India? ,kerala,4.0,4,93,False
+Which state has the Elephant as its famous animal? ,Kerala,4.0,4,94,False
+Gudi Padwa is celebrated in which state? ,Maharashtra,4.0,4,95,False
+Rongali Bihu is celebrated in which state? ,Assam,4.0,4,96,False
+Hornbill Festival is celebrated in which state? ,Nagaland,4.0,4,97,False
+Manipuri dance is from which state?,Manipur,4.0,4,98,False
+Garba is from which state?,Gujarat,4.0,4,99,False
+Which state is famous for badminton? ,Telangana,4.5,4,100,False
+Where is Fatehpur Sikri? ,Uttar Pradesh,4.5,4,101,False
+Which state is famous for Puran Poli,Maharashtra,4.5,4,102,False
+Sachin Tendulkar belongs to which state?,Maharashtra,4.5,4,103,False
+MS Dhoni belongs to which state?,Jharkhand,4.5,4,104,False
+Mahatma Gandhi was born in which state? ,Gujarat,4.5,4,105,False
+Bhagat Singh was born in which state? ,Punjab,4.5,4,106,False
+Eden Gardens cricket stadium is in which state? ,West Bengal,4.5,4,107,False
+Which state is famous for hockey?,Punjab,4.5,4,108,False
+Which state is famous for kho kho?,Maharashtra,4.5,4,109,False
+In which state are the Elephanta Caves located,Maharashtra,4.9,4,110,False
+Beach Festival is celebrated in which Union Territory?,Andaman and Nicobar Islands,4.9,4,111,False
+Viper Island ruins are in which Union Territory?,Andaman and Nicobar Islands,4.9,4,112,False
+Which state is called the Manchester of India? ,Gujarat,4.9,4,113,False
+Munnar is in which state?,Kerala,4.9,4,114,False
+Ziro is in which state?,Arunachal Pradesh,4.9,4,115,False
+Kohima is the capital of which state?,Nagaland,4.9,4,116,False
+Imphal is the capital of which state?,Manipur,4.9,4,117,False
+Vishu is celebrated in which state?,Kerala,4.9,4,118,False
+Which state is called the land of black diamonds? ,Jharkhand ,4.9,4,119,False
+Which state has the Blackbuck as its famous animal? ,Andhra Pradesh,5.0,5,120,False
+Which state has the Mahua tree as its famous tree? ,Chhattisgarh,5.0,5,121,False
+Which state has the Sarus Crane as its famous bird? ,Uttar Pradesh,5.0,5,122,False
+Jallianwala Bagh is in which state?,Punjab,5.0,5,123,False
+Which state is famous for tea?,Assam,5.0,5,124,False
+Jawaharlal Nehru was born in which state? ,Uttar Pradesh,5.0,5,125,False
+Ratan Tata belongs to which state? ,Maharashtra,5.0,5,126,False
+Which state is known for producing wrestlers in Sonipat district? ,Haryana,5.0,5,127,False
+Which Union Territory speaks Dogri? ,Jammu and Kashmir,5.0,5,128,False
+Which state speaks Nepali? ,Sikkim,5.0,5,129,False
+Subhas Chandra Bose was born in which state? ,West Bengal,5.5,5,130,False
+Rani Lakshmibai was from which state? ,Uttar Pradesh,5.5,5,131,False
+Chandrashekhar Azad was from which state? ,Madhya Pradesh,5.5,5,132,False
+Sardar Vallabhbhai Patel was from which state? ,Gujarat ,5.5,5,133,False
+Bal Gangadhar Tilak was from which state? ,Maharashtra,5.5,5,134,False
+Which state is famous for football? ,West Bengal,5.5,5,135,False
+Which state is famous for chess grandmasters? ,Tamil Nadu,5.5,5,136,False
+Gir Forest is in which state? ,Gujarat,5.5,5,137,False
+Desert National Park is in which state?,Rajasthan,5.5,5,138,False
+Largest fruit producing state?,Andhra Pradesh,5.5,5,139,False
+Mohiniyattam is from which state? ,Kerala,5.9,5,140,False
+Which state is famous for boat racing? ,Kerala,5.9,5,141,False
+Which state is famous for polo? ,Manipur,5.9,5,142,False
+Annie Besant worked in which state? ,Tamil Nadu,5.9,5,143,False
+APJ Abdul Kalam belongs to which state?,Tamil Nadu,5.9,5,144,False
+Lata Mangeshkar belongs to which state? ,Maharashtra,5.9,5,145,False
+Mother Teresa worked in which state? ,West Bengal,5.9,5,146,False
+PV Sindhu belongs to which state?,Telangana,5.9,5,147,False
+Losar Festival is celebrated in which state?,Arunachal Pradesh,5.9,5,148,False
+Valley of Flowers is in which state?,Uttarakhand,5.9,5,149,False
+Ajanta Caves are in which state? ,Maharashtra,6.0,6,150,False
+Ellora Caves are in which state? ,Maharashtra,6.0,6,151,False
+Vembanad Lake is in which state? ,Kerala,6.0,6,152,False
+Jagannath Temple is in which state?,Odisha,6.0,6,153,False
+Which state is famous for coffee?,Karnataka,6.0,6,154,False
+Shivalik Hills are in which state? ,Himachal Pradesh,6.0,6,155,False
+Sunderbans are in which state? ,West Bengal,6.0,6,156,False
+Rameswaram Temple is in which state? ,Tamil Nadu,6.0,6,157,False
+CV Raman was from which state?,Rajasthan,6.0,6,158,False
+Nilgiri Hills are in which state?,Tamil Nadu,6.0,6,159,False
+Maurya dynasty was in which state? ,Bihar,6.5,6,160,False
+Gupta dynasty originated from which state? ,Uttar Pradesh,6.5,6,161,False
+The Kosi River flows in which state? ,Bihar,6.5,6,162,False
+Which state has Aligarh Muslim University?,Uttar Pradesh,6.5,6,163,False
+What is the smallest state in India by area?,Goa,6.5,6,164,False
+Kushan dynasty was in which state? ,Uttar Pradesh,6.5,6,165,False
+Kharchi Puja is celebrated in which state? ,Tripura,6.5,6,166,False
+Thrissur Pooram is celebrated in which state? ,Kerala,6.5,6,167,False
+Chapchar Kut is celebrated in which state?,Mizoram,6.5,6,168,False
+Hemis Festival is celebrated in which state?,Ladakh,6.5,6,169,False
+Hooghly flows in which state? ,West Bengal,6.9,6,170,False
+Khasi Hills are in which state? ,Meghalaya,6.9,6,171,False
+Vindhya Hills are in which state? ,Madhya Pradesh,6.9,6,172,False
+Kanchenjunga is in which state? ,Sikkim,6.9,6,173,False
+Nanda dynasty was in which state? ,Bihar,6.9,6,174,False
+In which state does the Yamuna join the Ganga? ,Uttar Pradesh,6.9,6,175,False
+In which state does the Mahananda join the Ganga? ,West Bengal,6.9,6,176,False
+In which state does the Godavari meet the Bay of Bengal? ,Andhra Pradesh,6.9,6,177,False
+Chilika Lake is in which state?,Odisha,6.9,6,178,False
+Satpura Range is in which state?,Madhya Pradesh,6.9,6,179,False
+Which state is famous for silk? ,Karnataka,7.0,7,180,False
+Which state is famous for steel? ,Jharkhand,7.0,7,181,False
+In which state is the Nalanda University ruins located,Bihar,7.0,7,182,False
+Jim Corbett National Park is in which state?,Uttarakhand,7.0,7,183,False
+Bibi Ka Maqbara is in which state?,Maharashtra,7.0,7,184,False
+Manas National Park is in which state? ,Assam,7.0,7,185,False
+Saga Dawa is celebrated in which state? ,Sikkim,7.0,7,186,False
+Ambubachi Mela is celebrated in which state? ,Assam,7.0,7,187,False
+Bandhavgarh National Park is in which state?,Madhya Pradesh,7.0,7,188,False
+Kanha National Park is in which state?,Madhya Pradesh,7.0,7,189,False
+Dachigam National Park is in which state? ,Jammu and Kashmir,7.5,7,190,False
+Chola dynasty was in which state? ,Tamil Nadu,7.5,7,191,False
+Maratha Empire was in which state? ,Maharashtra,7.5,7,192,False
+In which state is Sawai Mansingh Stadium?,Rajasthan,7.5,7,193,False
+In which state is Rajiv Gandhi International Stadium?,Telangana,7.5,7,194,False
+Jute is grown most in which state? ,West Bengal,7.5,7,195,False
+Rubber is grown most in which state? ,Kerala,7.5,7,196,False
+Vijayanagara Empire was in which state? ,Karnataka,7.5,7,197,False
+Which state is famous for Bardo Chham dance?,Arunachal Pradesh,7.5,7,198,False
+Which state is famous for Dhol Cholom dance?,Manipur,7.5,7,199,False
+Wildlife corridors cross which states?,"Madhya Pradesh, Maharashtra, Chhattisgarh",7.9,7,200,False
+States that share Satpura National Park or Tiger Reserve area?,"Madhya Pradesh, Maharashtra",7.9,7,201,False
+Wildlife tourism is active in which states?   ,"Madhya Pradesh, Karnataka, Assam, Chhattisgarh",7.9,7,202,False
+Name the states sharing border with China? ,"Arunachal Pradesh, Sikkim, Himachal Pradesh, Ladakh,Uttarakhand ",7.9,7,203,False
+Tribal folk traditions thrive in which states?   ,"Chhattisgarh, Odisha, Jharkhand, Madhya Pradesh",7.9,7,204,False
+Buddhist tourism circuit covers which states?,"Bihar, Uttar Pradesh, Madhya Pradesh",7.9,7,205,False
+Hill stations are found in which states?,"Himachal Pradesh, Uttarakhand, Tamil Nadu, Sikkim",7.9,7,206,False
+In which state is Holkar Stadium? ,Madhya Pradesh,7.9,7,207,False
+Indo Gangetic Plain lies in which states?,"Punjab, Haryana, Uttar Pradesh, Bihar, West Bengal",7.9,7,208,False
+Buddhist heritage is preserved in which states?,"Bihar, Uttar Pradesh, Sikkim, Arunachal Pradesh",7.9,7,209,False
+Naga Movement was in which state? ,Nagaland,8.0,8,210,False
+Telangana Armed Struggle was in which state? ,Telangana,8.0,8,211,False
+Which state is known for electronic hubs in Noida? ,Uttar Pradesh,8.0,8,212,False
+Which state speaks Khasi?,Meghalaya,8.0,8,213,False
+Which state speaks Mizo?,Mizoram,8.0,8,214,False
+Cellular Jail is in which Union Territory? ,Andaman and Nicobar Islands ,8.0,8,215,False
+Nanda Devi National Park is in which state? ,Uttarakhand,8.0,8,216,False
+Which Union Territory has made education free till class 12? ,Delhi,8.0,8,217,False
+Which state has Chitrakote Falls?,Chhattisgarh,8.0,8,218,False
+Which state has Kempty Falls?,Uttarakhand,8.0,8,219,False
+Which states are called Textile hub of India? ,"Maharashtra, Gujarat",8.5,8,220,False
+Ashokan Pillars located in which states?,"Bihar, Uttar Pradesh, Delhi",8.5,8,221,False
+Ancient university ruins found in which states?,"Bihar, Uttar Pradesh",8.5,8,222,False
+Azim Premji belongs to which state?,Karnataka,8.5,8,223,False
+Jyoti Basu belongs to which state?,West Bengal,8.5,8,224,False
+Deciduous forests found in which states?,"Chhattisgarh, Jharkhand, Odisha, Madhya Pradesh",8.5,8,225,False
+Mangrove forests are found in which states?,"West Bengal, Odisha, Andhra Pradesh",8.5,8,226,False
+From which state was Rani Gaidinliu? ,Manipur,8.5,8,227,False
+Kittur Rebellion happened in which state?,Karnataka,8.5,8,228,False
+Vellore Mutiny happened in which state?,Tamil Nadu,8.5,8,229,False
+Which states is famous for shipyards? ,"Kerala, Andhra Pradesh, Maharashtra, West Bengal, Goa",8.9,8,230,False
+Indo Islamic architecture found in which states?,"Delhi, Uttar Pradesh, Telangana",8.9,8,231,False
+Ancient cave temples exist in which states?  ,"Maharashtra, Karnataka, Madhya Pradesh",8.9,8,232,False
+Elephant reserves are in which states?,"Assam, Kerala, Karnataka, Odisha",8.9,8,233,False
+Deccan Plateau lies in which states?,"Maharashtra, Karnataka, Andhra Pradesh, Telangana, Tamil Nadu",8.9,8,234,False
+Naval base INS Jarawa is in which Union Territory?,Andaman and Nicobar Islands,8.9,8,235,False
+States sharing border with Bangladesh?,"West Bengal, Assam, Meghalaya, Tripura, Mizoram",8.9,8,236,False
+The Green Revolution states are mainly?,"Punjab, Haryana, Uttar Pradesh, Bihar",8.9,8,237,False
+Tiger Reserves are found in which states?,"Madhya Pradesh, Karnataka, Maharashtra, Chhattisgarh",8.9,8,238,False
+Biosphere reserves exist in which states?,"Tamil Nadu, Karnataka, Madhya Pradesh, Sikkim",8.9,8,239,False
+Which state has Presidency University? ,West Bengal,9.0,9,240,False
+Which state has Osmania University? ,Telangana,9.0,9,241,False
+Which state is largest producer of coal? ,Jharkhand,9.0,9,242,False
+Which state has the highest literacy rate?,Kerala,9.0,9,243,False
+Which state has the lowest literacy rate?,Bihar,9.0,9,244,False
+Which state has Chambal ravines? ,"Madhya Pradesh, Rajasthan",9.0,9,245,False
+Which state has Barak River basin? ,"Manipur , Assam",9.0,9,246,False
+Mughal cultural impact is seen in which states?,"Uttar Pradesh, Delhi, Bihar",9.0,9,247,False
+Which state is Indias largest producer of food grains?,Uttar Pradesh,9.0,9,248,False
+Which state is Indias largest producer of oilseeds?,Madhya Pradesh,9.0,9,249,False
+Kaveri water dispute involves which states?,"Karnataka, Tamil Nadu, Kerala, Puducherry",9.5,9,250,False
+Krishna River dispute involves which states?   ,"Maharashtra, Karnataka, Telangana, Andhra Pradesh",9.5,9,251,False
+Narmada water dispute is between? ,"Madhya Pradesh, Gujarat, Maharashtra, Rajasthan",9.5,9,252,False
+Which state has Karakoram Range?,Ladakh,9.5,9,253,False
+Which state has Dhauladhar Range?,Himachal Pradesh,9.5,9,254,False
+Which state has literacy above 90 percent? ,"Kerala,Mizoram",9.5,9,255,False
+Bandhani fabric used in which states?,"Gujarat, Rajasthan",9.5,9,256,False
+States with major international airports?,"Delhi, Maharashtra, Karnataka, Tamil Nadu, Kerala, West Bengal",9.5,9,257,False
+Non Cooperation Movement was led in which state strongly?,West Bengal,9.5,9,258,False
+Civil Disobedience began in which state with Dandi March?,Gujarat,9.5,9,259,False
+Which union territory is highest in literacy? ,Lakshadweep,9.9,9,260,False
+The rice bowl of India includes which states? ,"Andhra Pradesh, Telangana, West Bengal,Odisha, Chhattisgarh, Tamil Nadu",9.9,9,261,False
+Yamuna water dispute is between? ,"Delhi, Haryana, Uttar Pradesh",9.9,9,262,False
+Coastal plains exist in which states?,"Gujarat, Maharashtra, Goa, Kerala, Tamil Nadu, Andhra Pradesh, Odisha, West Bengal",9.9,9,263,False
+Industrial corridors pass through which states?,"Maharashtra, Gujarat, Madhya Pradesh, Uttar Pradesh, Tamil Nadu",9.9,9,264,False
+Freight corridors run across which states?,"Uttar Pradesh, Bihar, Haryana, Rajasthan, Gujarat, Maharashtra",9.9,9,265,False
+Major railway zones span which states?,"West Bengal, Maharashtra, Uttar Pradesh, Tamil Nadu, Gujarat",9.9,9,266,False
+States sharing border with Pakistan?,"Jammu and Kashmir, Punjab, Rajasthan, Gujarat",9.9,9,267,False
+Athirapally Falls is in which state?,Kerala,9.9,9,268,False
+Subarnarekha water dispute is between which states?,"Jharkhand, Odisha, West Bengal",9.9,9,269,False
+Which state is largest producer of petroleum in India? ,Assam,10.0,10,270,False
+British presidencies governed which states?,"West Bengal, Maharashtra, Tamil Nadu",10.0,10,271,False
+what are Three Least populous states?,"Sikkim, Mizoram, Arunachal Pradesh",10.0,10,272,False
+Which state is famous for ship building?,Goa,10.0,10,273,False
+Which state is famous for diamond cutting?,Gujarat,10.0,10,274,False
+States with population over 10 crore?,"Uttar Pradesh, Maharashtra, Bihar",10.0,10,275,False
+Salt Satyagraha marches occurred in which states?,"Gujarat, Tamil Nadu, Karnataka",10.0,10,276,False
+In which state is the Kudremukh Iron Ore plant located,Karnataka,10.0,10,277,False
+Ashfaqulla Khan was from which state?,Uttar Pradesh,10.0,10,278,False
+Khudiram Bose was from which state?,West Bengal,10.0,10,279,False
+Handloom culture is rich in which states?,"Assam, Odisha, Andhra Pradesh, Tamil Nadu",10.5,10,280,False
+Bauxite is mined in which states?,"Odisha, Chhattisgarh, Maharashtra, Gujarat",10.5,10,281,False
+Mica is mainly produced in which states?,"Jharkhand, Bihar, Rajasthan, Andhra Pradesh",10.5,10,282,False
+The Battle of Plassey was fought in which state,West Bengal,10.5,10,283,False
+The Kalinga War was fought in which state,Odisha,10.5,10,284,False
+Azad Hind Fauj links found in which states?,"West Bengal, Manipur, Nagaland",10.5,10,285,False
+Revolutionary activity were most active in which states?   ,"West Bengal, Punjab, Uttar Pradesh, Maharashtra",10.5,10,286,False
+Inland waterways used in which states?,"West Bengal, Assam, Kerala",10.5,10,287,False
+British colonial buildings found in which states?,"West Bengal, Tamil Nadu, Maharashtra",10.5,10,288,False
+Coalition governments ruled which states and union territory?,"Maharashtra, Jammu and Kashmir, Bihar",10.5,10,289,False
+Which states are the major hubs of the automobile industry in India?,"Tamil Nadu, Maharashtra, Haryana",10.9,10,290,False
+The Cotton textile industry belt runs through which states?,"Maharashtra, Gujarat, Madhya Pradesh, Tamil Nadu",10.9,10,291,False
+which are the 3 fast growing population states?,"Uttar Pradesh, Rajasthan, Madhya Pradesh",10.9,10,292,False
+Which states has Pir Panjal Range? ,"Jammu and Kashmir, Himachal Pradesh",10.9,10,293,False
+Mullaperiyar dam dispute involves which states?,"Kerala, Tamil Nadu",10.9,10,294,False
+National Waterway 1 connects which states?   ,"Uttar Pradesh, Bihar, Jharkhand, West Bengal",10.9,10,295,False
+Mount Harriet National Park is in which Union Territory?,Andaman and Nicobar Islands,10.9,10,296,False
+Which Indian states are landlocked and does not share a boundary with any other country?,"Haryana,Madhya Pradesh,Jharkhand,Chhattisgarh,Telangana",10.9,10,297,False
+Yamuna water sharing involves which states?,"Uttarakhand, Himachal Pradesh, Haryana, Delhi, Uttar Pradesh, Rajasthan",10.9,10,298,False
+Godavari water dispute is between which states?,"Maharashtra, Telangana, Andhra Pradesh, Odisha, Karnataka, Chhattisgarh",10.9,10,299,False
+Barren Island volcano is in which Union Territory?,Andaman and Nicobar Islands,11.0,11,300,False
+In which state is the Korba Thermal Power Plant located,Chhattisgarh,11.0,11,301,False
+In which state is the Talcher Coalfield located,Odisha,11.0,11,302,False
+Which state is the largest producer of Manganese in India? ,Odisha ,11.0,11,303,False
+Which state has the highest GDP in India?,Maharashtra,11.0,11,304,False
+Regional parties dominate which states?   ,"West Bengal, Odisha, Telangana, Tamil Nadu",11.0,11,305,False
+In which state is the Indravati River located,Chhattisgarh,11.0,11,306,False
+In which state is the Haldia Petrochemical Complex located?,West Bengal,11.0,11,307,False
+In which state is the UNESCO site Manas Wildlife Sanctuary located,Assam,11.0,11,308,False
+Which state shares its border with Myanmar at Moreh,Manipur,11.0,11,309,False
+Non Cooperation Movement was active in which states?,"West Bengal, Punjab, Gujarat, Uttar Pradesh",11.5,11,310,False
+INC sessions held in which states?,"Uttar Pradesh, West Bengal, Maharashtra, Andhra Pradesh",11.5,11,311,False
+which are the states along India Tibet border?,"Arunachal Pradesh, Sikkim, Himachal Pradesh, Ladakh",11.5,11,312,False
+Which state is Indias pharma hub ?,Telangana,11.5,11,313,False
+Which state is top in agriculture GDP?,Uttar Pradesh,11.5,11,314,False
+Narmada dam project impacted which states?,"Madhya Pradesh, Maharashtra, Gujarat, Rajasthan",11.5,11,315,False
+Coastal tourism thrives in which states?,"Goa, Kerala, Tamil Nadu, Odisha",11.5,11,316,False
+Spiritual tourism circuits are strong in which states?,"Uttarakhand, Himachal Pradesh, Tamil Nadu",11.5,11,317,False
+Eco tourism is promoted in which states?,"Kerala, Sikkim, Arunachal Pradesh",11.5,11,318,False
+Tribal tourism is emerging in which states?,"Odisha, Chhattisgarh, Jharkhand",11.5,11,319,False
+Polavaram project affects which states?   ,"Maharashtra, Karnataka, Chhattisgarh, Telangana",11.9,11,320,False
+In which states do the Aravalli Hills spread?,"Rajasthan, Haryana, Gujarat, Delhi",11.9,11,321,False
+Name the states included in the Green Revolution Phase one? ,"Punjab, Haryana, Uttar Pradesh",11.9,11,322,False
+Maratha Empire spread over which states?   ,"Maharashtra, Madhya Pradesh, Gujarat, Karnataka",11.9,11,323,False
+The state where Article 371A provides that no Act of Parliament applies unless approved by the Legislative Assembly.,Nagaland,11.9,11,324,False
+States contributing most to Indias pharmaceutical industry. ,"Gujarat, Maharashtra, Telangana, Andhra Pradesh",11.9,11,325,False
+States producing the maximum share of petroleum in India,"Assam, Gujarat, Rajasthan, Andhra Pradesh",11.9,11,326,False
+States with major steel plants under SAIL,"Jharkhand, Odisha, Chhattisgarh, West Bengal",11.9,11,327,False
+Western Ghats pass through which states?,"Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu",11.9,11,328,False
+In which states does the Indus River system flow inside India?,"Jammu and Kashmir, Himachal Pradesh, Punjab, Rajasthan",11.9,11,329,False
+In which state is the UNESCO site Western Ghats located,Maharashtra,12.0,12,330,False
+In which state is the Talcher Thermal Power Station located,Odisha,12.0,12,331,False
+In which state is the Koraput Bauxite Plant located,Odisha,12.0,12,332,False
+In which state is the Kudankulam Nuclear Power Plant located,Tamil Nadu,12.0,12,333,False
+In which state is the Kakrapar Atomic Power Plant located,Gujarat,12.0,12,334,False
+Gupta Empire ruled parts of which states?,"Uttar Pradesh, Bihar, Madhya Pradesh",12.0,12,335,False
+Delhi Sultanate ruled parts of which states?,"Delhi, Uttar Pradesh, Haryana",12.0,12,336,False
+Rajputana included which states?,"Rajasthan, Gujarat, Madhya Pradesh",12.0,12,337,False
+Mauryan Empire ruled which states?,"Bihar, Uttar Pradesh, Madhya Pradesh, Odisha",12.0,12,338,False
+Mughal Empire extended into which states?,"Delhi, Uttar Pradesh, Punjab, Rajasthan",12.0,12,339,False
+The Third Battle of Panipat was fought in which state,Haryana,12.5,12,340,False
+Which state has the highest number of operational SEZs Special Economic Zones?,Tamil Nadu,12.5,12,341,False
+Article 371G gives special provisions for which state?,Mizoram,12.5,12,342,False
+In which state is the Ennore Port located,Tamil Nadu,12.5,12,343,False
+In which state is the Mormugao Port located,Goa,12.5,12,344,False
+Nizam rule covered which states?,"Telangana, Maharashtra, Karnataka",12.5,12,345,False
+The Singrauli coalfields and power plants lie in which states?,"Madhya Pradesh, Uttar Pradesh",12.5,12,346,False
+The mineral rich Chota Nagpur Plateau covers parts of which states? ,"Jharkhand, Chhattisgarh, Odisha, West Bengal",12.5,12,347,False
+The Damodar Valley Coalfields lie in which states?,"Jharkhand, West Bengal",12.5,12,348,False
+The Iron ore belt of India covers which states?,"Odisha, Chhattisgarh, Jharkhand, Karnataka",12.5,12,349,False
+The Tropic of Cancer passes through which states?,"Gujarat,Rajasthan,Madhya Pradesh,Chhattisgarh,Jharkhand,Mizoram,West Bengal,Tripura",12.9,12,350,False
+States where Sixth Schedule provisions apply.,"Assam, Meghalaya, Tripura, Mizoram",12.9,12,351,False
+States where Inner Line Permit ILP is applicable,"Arunachal Pradesh, Nagaland, Mizoram, Manipur",12.9,12,352,False
+States formed by splitting linguistic zones post 1956 SRC.,"Andhra Pradesh, Kerala, Karnataka, Maharashtra, Gujarat",12.9,12,353,False
+States where Panchayati Raj has constitutional exception under Sixth Schedule,"Meghalaya, Mizoram, Nagaland",12.9,12,354,False
+States with high coverage under PMKisan scheme.,"Uttar Pradesh, Maharashtra, Madhya Pradesh, Bihar",12.9,12,355,False
+States hosting nuclear power plants,"Maharashtra, Gujarat, Tamil Nadu, Rajasthan, Karnataka",12.9,12,356,False
+States with major space centers of ISRO.,"Andhra Pradesh, Karnataka, Kerala, Tamil Nadu",12.9,12,357,False
+Choose the states under President rule for the longest duration historically? ,"Punjab, Jammu and Kashmir, Uttar Pradesh ",12.9,12,358,False
+States with Governor exercising special powers under 5th Schedule.,"Jharkhand, Chhattisgarh, Odisha, Madhya Pradesh, Andhra Pradesh, Telangana, Maharashtra, Rajasthan, Gujarat",12.9,12,359,False
